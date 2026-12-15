@@ -221,7 +221,7 @@ footer .logo{color:#fff}
       </div>
       <div class="facts">
         <span>Upper West Side or video</span>
-        <span>From $150</span>
+        <span>From $80</span>
       </div>
     </div>
     <div>
@@ -411,7 +411,7 @@ $('tracks').innerHTML=tracks.map(x=>`<article class="trk${x.main?' main':''}">
   <div class="who">${x.who}</div><h3>${x.t}</h3><p>${x.d}</p>
   <ul>${x.i.map(l=>`<li>${l}</li>`).join('')}</ul>
   ${x.main?`<div class="path">${[["Setup, 90 min","Their AI study system, built on their own classes"],["The next week","They use it on real homework and tests"],["Check-in, 30 min","Fix what didn't work and lock in the habit"]].map(([s,d])=>`<div><b>${s}</b><span>${d}</span></div>`).join('')}</div>`:''}
-  <div class="pick">${x.main?'Included in every program':'Add a focus session, $125'}</div></article>`).join('');
+  <div class="pick">${x.main?'Included in every program':'Add a focus session, $60'}</div></article>`).join('');
 
 const seg=[["Goals",10,"#1a30b0","Their classes, upcoming tests and school AI policy"],["How AI works",15,"#2340e0","Where it's wrong, how to check it, what never to share"],["Hands-on",50,"#3653ee","Tutor and quiz-me prompts, plus a study guide from their own notes"],["Save it",15,"#ff6b4a","Their Playbook, plus one thing to try that week"]];
 $('bar').innerHTML=seg.map(([n,m,c])=>`<div style="flex:${m};background:${c}${c==='#ff6b4a'?';color:#2a0c04':''}"><b>${n}</b><small>${m} min</small></div>`).join('');
@@ -419,13 +419,13 @@ $('steps').innerHTML=seg.map(([n,m,c,d])=>`<div><h3>${n}</h3><p>${d}</p></div>`)
   `<div class="ck"><h3>A week later: check-in</h3><p>30 minutes on how they actually used it. Fix bad habits, add the next step.</p></div>`;
 
 const plans=[
-  {t:"AI Study Setup",tag:"Most popular · 1:1",p:"$225",per:"90-min setup + 30-min check-in",top:1,
+  {t:"AI Study Setup",tag:"Most popular · 1:1",p:"$100",per:"90-min setup + 30-min check-in",top:1,
    i:["How AI works and what never to share","Tutor and quiz-me prompts for each class","A study guide from their own notes","Check-in a week later","Their own AI Study Playbook"]},
-  {t:"Setup + Focus",tag:"1:1",p:"$325",per:"Setup, check-in and one 60-min focus session",
-   i:["Everything in AI Study Setup","One focus area of their choice","Saves $25 over booking separately"]},
-  {t:"Squad Setup",tag:"3 to 4 friends or siblings",p:"$150",per:"per teen · 2-hr group setup + 45-min group check-in",
-   i:["The setup, taught as a small group","Everyone builds their own Playbook","Group focus session, $60 per teen"]},
-  {t:"Focus session",tag:"Add-on · 1:1",p:"$125",per:"60 min, after a setup",
+  {t:"Setup + Focus",tag:"1:1",p:"$160",per:"Setup, check-in and one 60-min focus session",
+   i:["Everything in AI Study Setup","One focus area of their choice","Everything booked together in one go"]},
+  {t:"Squad Setup",tag:"3 to 4 friends or siblings",p:"$80",per:"per teen · 2-hr group setup + 45-min group check-in",
+   i:["The setup, taught as a small group","Everyone builds their own Playbook","Group focus session, $40 per teen"]},
+  {t:"Focus session",tag:"Add-on · 1:1",p:"$60",per:"60 min, after a setup",
    i:["Any focus area","Book as many as they want","Build or coding projects usually take two"]}
 ];
 $('plans').innerHTML=plans.map(x=>`<article class="plan${x.top?' top':''}">
