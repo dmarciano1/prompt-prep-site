@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <title>Prompt Prep</title>
-<meta name="claude:search" content="Website for Prompt Prep, a winter-break AI literacy tutoring program that teaches teens to use AI as a study partner without cheating, with add-on focus areas like college planning, projects, creating, coding and life skills. Parents read how the setup session and check-in work, compare program prices, and request a free intro call. Clean cobalt and coral landing page with a chat-bubble checkmark logo, an illustrated laptop study session and a founder headshot.">
+<meta name="claude:search" content="Website for Prompt Prep, a winter-break AI literacy tutoring program that teaches teens to use AI as a study partner without cheating, with add-on focus areas like college planning, projects, creating, coding and life skills. Parents read how the setup session and check-in work, compare program prices, and request a free intro call. Clean cobalt and coral landing page with a terminal-prompt logo, an illustrated laptop study session and a founder headshot.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M9 4h22a6 6 0 0 1 6 6v14a6 6 0 0 1-6 6H18l-8 6.5V30H9a6 6 0 0 1-6-6V10a6 6 0 0 1 6-6z' fill='%232340e0'/%3E%3Cpath d='M12.5 17.5l5 5 10-10' stroke='%23ff6b4a' stroke-width='4.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='11' fill='%232340e0'/%3E%3Cpath d='M13 16l8 8-8 8' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M25 32h11' stroke='%23ff6b4a' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0b1026);
@@ -48,9 +48,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 /* logo */
 .logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:21px;letter-spacing:-.035em;flex:none}
 .logo svg{width:34px;height:34px;flex:none}
-.logo .b{fill:var(--co)}
-.logo.w .b{fill:#fff}
-.logo .c{stroke:var(--acc)}
+.logo .wm{font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;font-weight:700;font-size:19px;letter-spacing:-.03em}
+@keyframes blink{50%{opacity:0}}
+.logo .cur{animation:blink 1.1s steps(1) infinite}
+@media(prefers-reduced-motion:reduce){.logo .cur{animation:none}}
 
 /* nav */
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
@@ -197,7 +198,7 @@ footer .logo{color:#fff}
 <body>
 
 <nav aria-label="Main">
-  <a class="logo" href="#top" aria-label="Prompt Prep home"><svg viewBox="0 0 40 40" aria-hidden="true"><path class="b" d="M9 4h22a6 6 0 0 1 6 6v14a6 6 0 0 1-6 6H18l-8 6.5V30H9a6 6 0 0 1-6-6V10a6 6 0 0 1 6-6z"/><path class="c" d="M12.5 17.5l5 5 10-10" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Prompt Prep</a>
+  <a class="logo" href="#top" aria-label="Prompt Prep home"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="6" width="40" height="36" rx="9" fill="none" stroke="currentColor" stroke-width="4"/><path d="M14 18l7 6-7 6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path class="cur" d="M25 31h10" stroke="#ff6b4a" stroke-width="4" stroke-linecap="round"/></svg><span class="wm">promptprep</span></a>
   <div class="links">
     <a href="#focus">Focus areas</a>
     <a href="#how">How it works</a>
@@ -230,10 +231,7 @@ footer .logo{color:#fff}
           <linearGradient id="alu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6e9f4"/><stop offset="1" stop-color="#b7bed8"/></linearGradient>
           <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3653ee"/><stop offset="1" stop-color="#2a45d8"/></linearGradient>
         </defs>
-        <g transform="translate(372 6) scale(5.2)">
-          <path d="M9 4h22a6 6 0 0 1 6 6v14a6 6 0 0 1-6 6H18l-8 6.5V30H9a6 6 0 0 1-6-6V10a6 6 0 0 1 6-6z" fill="#ff6b4a"/>
-          <path d="M12.5 17.5l5 5 10-10" stroke="#fff" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
-        </g>
+        <g transform="translate(374 8) scale(4.4)"><rect x="2" y="2" width="44" height="40" rx="10" fill="#ff6b4a"/><path d="M14 15l8 7-8 7" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M26 30h10" stroke="#2a0c04" stroke-width="4" stroke-linecap="round"/></g>
         
         <ellipse cx="270" cy="412" rx="230" ry="16" fill="#0e1f8a" opacity=".45"/>
         <ellipse cx="510" cy="420" rx="80" ry="10" fill="#0e1f8a" opacity=".4"/>
@@ -260,7 +258,7 @@ footer .logo{color:#fff}
         <rect x="58" y="70" width="372" height="262" rx="16" fill="#151a33"/>
         <rect x="72" y="84" width="344" height="234" rx="6" fill="url(#scr)"/>
         <path d="M78 84h332a6 6 0 0 1 6 6v24H72V90a6 6 0 0 1 6-6z" fill="#fff"/>
-        <g transform="translate(84 90) scale(.45)"><path d="M9 4h22a6 6 0 0 1 6 6v14a6 6 0 0 1-6 6H18l-8 6.5V30H9a6 6 0 0 1-6-6V10a6 6 0 0 1 6-6z" fill="#2340e0"/><path d="M12.5 17.5l5 5 10-10" stroke="#ff6b4a" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+        <g transform="translate(84 90) scale(.38)"><rect x="4" y="6" width="40" height="36" rx="9" fill="none" stroke="#2340e0" stroke-width="4"/><path d="M14 18l7 6-7 6" fill="none" stroke="#2340e0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M25 31h10" stroke="#ff6b4a" stroke-width="4" stroke-linecap="round"/></g>
         <text x="106" y="104" font-family="Manrope,sans-serif" font-size="11" font-weight="800" fill="#0f1530">Biology study session</text>
         <g font-family="Manrope,sans-serif" font-size="11.5" font-weight="600">
           <rect x="196" y="126" width="206" height="44" rx="12" fill="#2340e0"/>
@@ -336,7 +334,7 @@ footer .logo{color:#fff}
 
 <section class="band" id="about">
   <div class="wrap about">
-    <figure class="photo"><img src="dylan.jpg" alt="Dylan Marciano, founder of Prompt Prep" width="640" height="736"><span aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M9 4h22a6 6 0 0 1 6 6v14a6 6 0 0 1-6 6H18l-8 6.5V30H9a6 6 0 0 1-6-6V10a6 6 0 0 1 6-6z" fill="#2340e0"/><path d="M12.5 17.5l5 5 10-10" stroke="#ff6b4a" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></figure>
+    <figure class="photo"><img src="dylan.jpg" alt="Dylan Marciano, founder of Prompt Prep" width="640" height="736"><span aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="4" y="6" width="40" height="36" rx="9" fill="none" stroke="#2340e0" stroke-width="4"/><path d="M14 18l7 6-7 6" fill="none" stroke="#2340e0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M25 31h10" stroke="#ff6b4a" stroke-width="4" stroke-linecap="round"/></svg></span></figure>
     <div>
       <h2>Hi, I'm Dylan.</h2>
       <p class="lead">Last summer I built AI tools for real businesses as a Forward Deployed Engineer intern at American Operator, and I'm heading to Accenture next. I study Management Information Systems at UT Austin's McCombs School of Business and grew up on the Upper West Side.</p>
@@ -384,7 +382,7 @@ footer .logo{color:#fff}
 
 <footer>
   <div class="wrap">
-    <a class="logo w" href="#top" aria-label="Prompt Prep home"><svg viewBox="0 0 40 40" aria-hidden="true"><path class="b" d="M9 4h22a6 6 0 0 1 6 6v14a6 6 0 0 1-6 6H18l-8 6.5V30H9a6 6 0 0 1-6-6V10a6 6 0 0 1 6-6z"/><path class="c" d="M12.5 17.5l5 5 10-10" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Prompt Prep</a>
+    <a class="logo w" href="#top" aria-label="Prompt Prep home"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="6" width="40" height="36" rx="9" fill="none" stroke="currentColor" stroke-width="4"/><path d="M14 18l7 6-7 6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path class="cur" d="M25 31h10" stroke="#ff6b4a" stroke-width="4" stroke-linecap="round"/></svg><span class="wm">promptprep</span></a>
     <span>AI literacy for teens. New York City, winter 2026 to 2027.</span>
   </div>
 </footer>
